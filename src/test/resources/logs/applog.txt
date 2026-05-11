@@ -1,44 +1,95 @@
-INFO    2022-10-18 15:04:11,471 [main] testcases.OpenAccountTest  - Test Execution started !!!
-INFO    2022-10-18 15:04:11,472 [main] testcases.OpenAccountTest  - OR Properties file loaded.
-INFO    2022-10-18 15:04:15,330 [main] testcases.BankManagerLoginTest  - Launching Chrome browser
-INFO    2022-10-18 15:04:17,106 [main] testcases.BankManagerLoginTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
-INFO    2022-10-18 15:04:17,175 [main] testcases.BankManagerLoginTest  - Clicking on an Element : bmlBtn_CSS
-INFO    2022-10-18 15:04:17,227 [main] testcases.BankManagerLoginTest  - Finding an Element : addCustBtn_CSS
-INFO    2022-10-18 15:04:17,236 [main] testcases.BankManagerLoginTest  - Finding an Element : addCustBtn_CSS
-INFO    2022-10-18 15:04:18,789 [main] testcases.AddCustomerTest  - Launching Chrome browser
-INFO    2022-10-18 15:04:20,310 [main] testcases.AddCustomerTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
-INFO    2022-10-18 15:04:20,368 [main] testcases.AddCustomerTest  - Clicking on an Element : bmlBtn_CSS
-INFO    2022-10-18 15:04:20,430 [main] testcases.AddCustomerTest  - Clicking on an Element : addCustBtn_CSS
-INFO    2022-10-18 15:04:20,518 [main] testcases.AddCustomerTest  - Typing in an Element : firstname_CSS and entered the value as :Raman
-INFO    2022-10-18 15:04:20,534 [main] testcases.AddCustomerTest  - Typing in an Element : lastname_XPATH and entered the value as :Arora
-INFO    2022-10-18 15:04:20,553 [main] testcases.AddCustomerTest  - Typing in an Element : postcode_CSS and entered the value as :A234324
-INFO    2022-10-18 15:04:24,678 [main] testcases.AddCustomerTest  - Clicking on an Element : addbtn_CSS
-INFO    2022-10-18 15:04:25,568 [main] testcases.AddCustomerTest  - Launching Firefox browser
-INFO    2022-10-18 15:04:29,937 [main] testcases.AddCustomerTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
-INFO    2022-10-18 15:04:30,079 [main] testcases.AddCustomerTest  - Clicking on an Element : bmlBtn_CSS
-INFO    2022-10-18 15:04:30,368 [main] testcases.AddCustomerTest  - Clicking on an Element : addCustBtn_CSS
-INFO    2022-10-18 15:04:30,464 [main] testcases.AddCustomerTest  - Typing in an Element : firstname_CSS and entered the value as :Tom
-INFO    2022-10-18 15:04:30,504 [main] testcases.AddCustomerTest  - Typing in an Element : lastname_XPATH and entered the value as :Smith
-INFO    2022-10-18 15:04:30,548 [main] testcases.AddCustomerTest  - Typing in an Element : postcode_CSS and entered the value as :D53434
-INFO    2022-10-18 15:04:34,685 [main] testcases.AddCustomerTest  - Clicking on an Element : addbtn_CSS
-INFO    2022-10-18 15:04:35,914 [main] testcases.OpenAccountTest  - Launching Chrome browser
-INFO    2022-10-18 15:04:37,473 [main] testcases.OpenAccountTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
-INFO    2022-10-18 15:04:37,534 [main] testcases.OpenAccountTest  - Clicking on an Element : bmlBtn_CSS
-INFO    2022-10-18 15:04:37,774 [main] testcases.OpenAccountTest  - Clicking on an Element : openaccount_CSS
-INFO    2022-10-18 15:04:37,846 [main] testcases.OpenAccountTest  - Selecting an Element : customer_CSS and selected the value as :Harry Potter
-INFO    2022-10-18 15:04:37,858 [main] testcases.OpenAccountTest  - Selecting an Element : currency_CSS and selected the value as :Rupee
-INFO    2022-10-18 15:04:42,060 [main] testcases.OpenAccountTest  - Clicking on an Element : process_CSS
-INFO    2022-10-18 15:04:42,900 [main] testcases.OpenAccountTest  - Launching Chrome browser
-INFO    2022-10-18 15:04:44,340 [main] testcases.OpenAccountTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
-INFO    2022-10-18 15:04:44,453 [main] testcases.OpenAccountTest  - Clicking on an Element : bmlBtn_CSS
-INFO    2022-10-18 15:04:44,543 [main] testcases.OpenAccountTest  - Clicking on an Element : openaccount_CSS
-INFO    2022-10-18 15:04:44,615 [main] testcases.OpenAccountTest  - Selecting an Element : customer_CSS and selected the value as :Ron Weasly
-INFO    2022-10-18 15:04:44,629 [main] testcases.OpenAccountTest  - Selecting an Element : currency_CSS and selected the value as :Dollar
-INFO    2022-10-18 15:04:48,770 [main] testcases.OpenAccountTest  - Clicking on an Element : process_CSS
-INFO    2022-10-18 15:04:49,602 [main] testcases.OpenAccountTest  - Launching Firefox browser
-INFO    2022-10-18 15:04:54,198 [main] testcases.OpenAccountTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
-INFO    2022-10-18 15:04:54,339 [main] testcases.OpenAccountTest  - Clicking on an Element : bmlBtn_CSS
-INFO    2022-10-18 15:04:54,626 [main] testcases.OpenAccountTest  - Clicking on an Element : openaccount_CSS
-INFO    2022-10-18 15:04:54,724 [main] testcases.OpenAccountTest  - Selecting an Element : customer_CSS and selected the value as :Hermoine Granger
-INFO    2022-10-18 15:04:54,751 [main] testcases.OpenAccountTest  - Selecting an Element : currency_CSS and selected the value as :Pound
-INFO    2022-10-18 15:04:58,863 [main] testcases.OpenAccountTest  - Clicking on an Element : process_CSS
+INFO    2026-05-08 11:48:58,407 [main] testcases.OpenAccountTest  - Test Execution started !!!
+INFO    2026-05-08 11:48:58,409 [main] testcases.OpenAccountTest  - OR Properties file loaded.
+INFO    2026-05-08 11:49:09,104 [TestNG-tests-3] testcases.OpenAccountTest  - Launching Chrome browser
+INFO    2026-05-08 11:49:09,128 [TestNG-tests-2] testcases.AddCustomerTest  - Launching Chrome browser
+INFO    2026-05-08 11:49:09,178 [TestNG-tests-1] testcases.BankManagerLoginTest  - Launching Chrome browser
+INFO    2026-05-08 11:49:12,943 [TestNG-tests-2] testcases.AddCustomerTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
+INFO    2026-05-08 11:49:12,951 [TestNG-tests-3] testcases.OpenAccountTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
+INFO    2026-05-08 11:49:13,109 [TestNG-tests-3] testcases.OpenAccountTest  - Clicking on an Element : bmlBtn_CSS
+INFO    2026-05-08 11:49:13,620 [TestNG-tests-1] testcases.BankManagerLoginTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
+INFO    2026-05-08 11:49:13,709 [TestNG-tests-2] testcases.AddCustomerTest  - Clicking on an Element : bmlBtn_CSS
+INFO    2026-05-08 11:49:13,797 [TestNG-tests-1] testcases.BankManagerLoginTest  - Clicking on an Element : bmlBtn_CSS
+ERROR   2026-05-08 11:49:43,144 [TestNG-tests-3] testcases.OpenAccountTest  - Error while clicking on an Element : Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "button[ng-class='btnClass2']"
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "button[ng-class='btnClass2']"
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+ERROR   2026-05-08 11:49:43,718 [TestNG-tests-2] testcases.AddCustomerTest  - Error while clicking on an Element : Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "body > div.ng-scope > div > div.ng-scope > div > div.center > button:nth-child(1)"
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "body > div.ng-scope > div > div.ng-scope > div > div.center > button:nth-child(1)"
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+INFO    2026-05-08 11:49:44,413 [TestNG-tests-3] testcases.OpenAccountTest  - Launching Chrome browser
+INFO    2026-05-08 11:49:45,072 [TestNG-tests-2] testcases.AddCustomerTest  - Launching Firefox browser
+INFO    2026-05-08 11:49:45,821 [TestNG-tests-3] testcases.OpenAccountTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
+INFO    2026-05-08 11:49:45,912 [TestNG-tests-3] testcases.OpenAccountTest  - Clicking on an Element : bmlBtn_CSS
+INFO    2026-05-08 11:49:50,248 [TestNG-tests-2] testcases.AddCustomerTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
+INFO    2026-05-08 11:49:50,372 [TestNG-tests-2] testcases.AddCustomerTest  - Clicking on an Element : bmlBtn_CSS
+ERROR   2026-05-08 11:50:15,921 [TestNG-tests-3] testcases.OpenAccountTest  - Error while clicking on an Element : Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "button[ng-class='btnClass2']"
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "button[ng-class='btnClass2']"
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+INFO    2026-05-08 11:50:17,046 [TestNG-tests-3] testcases.OpenAccountTest  - Launching Firefox browser
+ERROR   2026-05-08 11:50:20,391 [TestNG-tests-2] testcases.AddCustomerTest  - Error while clicking on an Element : Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "body > div.ng-scope > div > div.ng-scope > div > div.center > button:nth-child(1)"
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "body > div.ng-scope > div > div.ng-scope > div > div.center > button:nth-child(1)"
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+INFO    2026-05-08 11:50:20,810 [TestNG-tests-3] testcases.OpenAccountTest  - Navigated to : https://www.way2automation.com/angularjs-protractor/banking/#/login
+INFO    2026-05-08 11:50:21,064 [TestNG-tests-3] testcases.OpenAccountTest  - Clicking on an Element : bmlBtn_CSS
+ERROR   2026-05-08 11:50:51,074 [TestNG-tests-3] testcases.OpenAccountTest  - Error while clicking on an Element : Error {
+  message='Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "button[ng-class='btnClass2']"
+============================================================
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector "button[ng-class='btnClass2']"
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
