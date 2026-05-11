@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Data Driven Framework]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="extentlisteners.ExtentListeners"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="Bank Manager Login Test(failed)">
+    <classes>
+      <class name="testcases.BankManagerLoginTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="quitPlaywright"/>
+          <include name="quit"/>
+          <include name="loginAsBankManager"/>
+        </methods>
+      </class> <!-- testcases.BankManagerLoginTest -->
+    </classes>
+  </test> <!-- Bank Manager Login Test(failed) -->
+  <test thread-count="5" parallel="tests" name="Add Customer Test(failed)">
+    <classes>
+      <class name="testcases.AddCustomerTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="quitPlaywright"/>
+          <include name="addCustomerTest" invocation-numbers="0 1 2"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- testcases.AddCustomerTest -->
+    </classes>
+  </test> <!-- Add Customer Test(failed) -->
+  <test thread-count="5" parallel="tests" name="Open Account Test(failed)">
+    <classes>
+      <class name="testcases.OpenAccountTest">
+        <methods>
+          <include name="openAccountTest" invocation-numbers="0 1 2"/>
+          <include name="setUp"/>
+          <include name="quitPlaywright"/>
+          <include name="quit"/>
+        </methods>
+      </class> <!-- testcases.OpenAccountTest -->
+    </classes>
+  </test> <!-- Open Account Test(failed) -->
+</suite> <!-- Failed suite [Data Driven Framework] -->

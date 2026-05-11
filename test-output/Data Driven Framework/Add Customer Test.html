@@ -1,0 +1,247 @@
+<html>
+<head>
+<title>TestNG:  Add Customer Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Add Customer Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/2/1</td>
+</tr><tr>
+<td>Started on:</td><td>Fri May 08 11:48:58 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>83 seconds (83764 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testcases.AddCustomerTest.addCustomerTest()'><b>addCustomerTest</b><br>Test class: testcases.AddCustomerTest<br>Parameters: {browser=chrome, postcode=A234324, Runmode=Y, lastname=Arora, firstname=Raman}</td>
+<td><div><pre>java.lang.AssertionError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+	at base.BaseTest.click(BaseTest.java:85)
+	at testcases.AddCustomerTest.addCustomerTest(AddCustomerTest.java:27)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1836118529", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1836118529'><pre>java.lang.AssertionError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+	at org.testng.Assert.fail(Assert.java:96)
+	at base.BaseTest.click(BaseTest.java:85)
+	at testcases.AddCustomerTest.addCustomerTest(AddCustomerTest.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:577)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:648)
+	at org.testng.TestRunner.run(TestRunner.java:505)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+	at org.testng.SuiteRunner.access$000(SuiteRunner.java:40)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:489)
+	at org.testng.internal.thread.ThreadUtil$1.call(ThreadUtil.java:52)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+</pre></div></td>
+<td>44</td>
+<td>testcases.AddCustomerTest@12d2ce03</td></tr>
+<tr>
+<td title='testcases.AddCustomerTest.addCustomerTest()'><b>addCustomerTest</b><br>Test class: testcases.AddCustomerTest<br>Parameters: {browser=firefox, postcode=D53434, Runmode=Y, lastname=Smith, firstname=Tom}</td>
+<td><div><pre>java.lang.AssertionError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+	at base.BaseTest.click(BaseTest.java:85)
+	at testcases.AddCustomerTest.addCustomerTest(AddCustomerTest.java:27)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace935761541", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace935761541'><pre>java.lang.AssertionError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;body &gt; div.ng-scope &gt; div &gt; div.ng-scope &gt; div &gt; div.center &gt; button:nth-child(1)&quot;
+============================================================
+    at ProgressController.run (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\progress.js:96:26)
+    at Frame.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\frames.js:1197:23)
+    at FrameDispatcher.click (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\frameDispatcher.js:173:30)
+    at DispatcherConnection.dispatch (C:\Users\POOJAP~1\AppData\Local\Temp\playwright-java-575593080061138245\package\lib\server\dispatchers\dispatcher.js:397:46)
+}
+	at org.testng.Assert.fail(Assert.java:96)
+	at base.BaseTest.click(BaseTest.java:85)
+	at testcases.AddCustomerTest.addCustomerTest(AddCustomerTest.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:577)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:648)
+	at org.testng.TestRunner.run(TestRunner.java:505)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+	at org.testng.SuiteRunner.access$000(SuiteRunner.java:40)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:489)
+	at org.testng.internal.thread.ThreadUtil$1.call(ThreadUtil.java:52)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+</pre></div></td>
+<td>36</td>
+<td>testcases.AddCustomerTest@12d2ce03</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testcases.AddCustomerTest.addCustomerTest()'><b>addCustomerTest</b><br>Test class: testcases.AddCustomerTest<br>Parameters: {browser=chrome, postcode=D53434, Runmode=N, lastname=Arora, firstname=Rahul}</td>
+<td><div><pre>org.testng.SkipException: Skipping the test : AddCustomerTest as the Run mode to Data set is NO
+	at utilities.DataUtil.checkExecution(DataUtil.java:32)
+	at testcases.AddCustomerTest.addCustomerTest(AddCustomerTest.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+... Removed 14 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1061808795", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1061808795'><pre>org.testng.SkipException: Skipping the test : AddCustomerTest as the Run mode to Data set is NO
+	at utilities.DataUtil.checkExecution(DataUtil.java:32)
+	at testcases.AddCustomerTest.addCustomerTest(AddCustomerTest.java:23)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:577)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+	at org.testng.TestRunner.privateRun(TestRunner.java:648)
+	at org.testng.TestRunner.run(TestRunner.java:505)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+	at org.testng.SuiteRunner.access$000(SuiteRunner.java:40)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:489)
+	at org.testng.internal.thread.ThreadUtil$1.call(ThreadUtil.java:52)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+</pre></div></td>
+<td>0</td>
+<td>testcases.AddCustomerTest@12d2ce03</td></tr>
+</table><p>
+</body>
+</html>
